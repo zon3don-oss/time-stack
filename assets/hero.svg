@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Time Stack. Real dates. Real links. What shipped.">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#09070f"/><stop offset=".62" stop-color="#17102b"/><stop offset="1" stop-color="#2b1454"/></linearGradient></defs>
+<rect width="1200" height="360" rx="28" fill="url(#g)"/>
+<circle cx="1030" cy="60" r="190" fill="#7C3AED" opacity=".22"/><circle cx="1080" cy="300" r="120" fill="#C9A24B" opacity=".14"/>
+<text x="72" y="92" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700" letter-spacing="6" fill="#C9A24B">COLIN YARBROH</text>
+<text x="68" y="190" font-family="Arial,Helvetica,sans-serif" font-size="92" font-weight="900" letter-spacing="-3" fill="#F4F3EF">TIME STACK</text>
+<text x="72" y="252" font-family="Arial,Helvetica,sans-serif" font-size="30" fill="#D8D2E8">Real dates. Real links. What shipped.</text>
+<rect x="72" y="288" width="180" height="6" rx="3" fill="#7C3AED"/><rect x="264" y="288" width="54" height="6" rx="3" fill="#C9A24B"/>
+<g font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#F4F3EF"><text x="920" y="150">BUILD</text><text x="920" y="190">PROVE</text><text x="920" y="230">SHIP</text></g>
+</svg>
